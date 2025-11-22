@@ -2,12 +2,12 @@
 export const barbershopData = {
   name: "BARBER BOZQ",
   tagline: "Premium Barbershop Experience",
-  description: "Barber BOZQ menyediakan layanan potong rambut profesional dengan hasil terbaik. Kami melayani pria, wanita, dan anak-anak dengan berbagai gaya rambut modern dan kekinian.",
+  description: "Barber BOZQ menyediakan layanan potong rambut profesional dengan hasil terbaik. Kami melayani pria, laki laki, dan anak-anak dengan berbagai gaya rambut modern dan kekinian.",
   
   contact: {
     phone: "0823-1432-6585",
     whatsapp: "62823-1432-6585",
-    address: "Jl. Raya Kedungrandu, RT.01/RW.03, Kebumen, Kedungrandu, Kec. Patikraja, Kabupaten Banyumas, Jawa Tengah 53171",
+    address: "Jl. Raya Kedungrandu, RT.01/RW.03, Kedungrandu, Kec. Patikraja, Kabupaten Banyumas, Jawa Tengah 53171",
     mapsUrl: "https://maps.app.goo.gl/rTZuASkrYJXhrSd59"
   },
   
